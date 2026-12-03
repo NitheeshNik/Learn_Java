@@ -1,12 +1,19 @@
 public class RecursionPractice {
     static void countdown(int n) {
         if (n == 0) {
-            System.out.println("Go !");
+            System.out.println("Go!");
             return;
         }
-        System.out.println(n + " ");
+        System.out.print(n + " ");
         countdown(n - 1);
+    }
 
+    static long factorial(int n) {
+        if (n <= 1) {
+            return 1;
+        }
+
+        return n * factorial(n - 1);
     }
 
     static int fib(int n) {
@@ -16,13 +23,9 @@ public class RecursionPractice {
         return fib(n - 1) + fib(n - 2);
     }
 
-    static long factorial(int n) {
-
-        return n * factorial(n - 1);
-    }
-
     public static void main(String[] args) {
         System.out.println(factorial(5));
+        countdown(3);
         System.out.println(fib(6));
     }
 }
