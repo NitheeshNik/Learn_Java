@@ -1,16 +1,37 @@
 public class Test {
-    static int sum(int... numbers) {
-        int total = 0;
-        for (int n : numbers) {
-            total += n;
+    static String getGrade(int marks) {
+        if (marks < 0 || marks > 100) {
+            return "Invalid";
+        } else if (marks >= 90) {
+            return "A";
+        } else if (marks >= 75) {
+            return "B";
+        } else if (marks >= 60) {
+            return "C";
+        } else if (marks >= 40) {
+            return "D";
         }
-        return total;
+        return "Fail";
+    }
+
+    static boolean isLeapYear(int year) {
+        return (year % 4 == 0 && year % 100 != 0) || year % 400 == 0;
+    }
+
+    static double average(int[] marks) {
+        if (marks.length == 0) {
+            return 0;
+        }
+        int sum = 0;
+        for (int mark : marks) {
+            sum += mark;
+        }
+        return (double) sum / marks.length;
     }
 
     public static void main(String[] args) {
-        System.out.println(sum());
-        System.out.println(sum(5));
-        System.out.println(sum(1, 2, 3, 4));
-        System.out.println(sum(1, 2, 3, 4, 5, 6, 76, 7, 87, 8, 8, 7, 6, 4));
+        System.out.println(getGrade(82));
+        System.out.println(isLeapYear(1900));
+        System.out.println(average(new int[] { 85, 90, 72, 38, 95 }));
     }
 }
