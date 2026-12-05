@@ -1,3 +1,5 @@
+package Arrays;
+
 public class ReversingAnArray {
     public static void main(String[] args) {
         int[] arr = { 800, 404, 3, 6, 999 };
