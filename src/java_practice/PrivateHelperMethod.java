@@ -18,6 +18,7 @@ class Main {
     public static void main(String[] args) {
         System.out.println(Validator.check(80));
         System.out.println(Validator.check(150));
+
         // System.out.println(Validator.isValidMark(80)); // this is private method you
         // can't call into main
     }
