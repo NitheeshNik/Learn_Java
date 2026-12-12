@@ -24,7 +24,7 @@ class Main {
     public static void main(String[] args) {
         Student s = new Student();
         System.out.println("Set 80 : " + (s.setMarks(80) ? "accepted" : "rejected"));
-        System.out.println("Set 150 : " + (s.setMarks(150)));
+        System.out.println("Set 150 : " + (s.setMarks(150) ? "accepted" : "rejected"));
         System.out.println("Marks   : " + s.getMarks());
     }
 }
