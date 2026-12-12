@@ -7,7 +7,7 @@ public class MethodToolKit {
         if (number <= 1) {
             return false;
         }
-        for (int i = 2; i <= Math.sqrt(number); i++) {
+        for (int i = 2; i <= MathDemo.sqrt(number); i++) {
             if (number % i == 0) {
                 return false;
             }
@@ -56,11 +56,11 @@ public class MethodToolKit {
     // Part B
     // Overloading
     static int max(int a, int b) {
-        return Math.max(a, b);
+        return MathDemo.max(a, b);
     }
 
     static int max(int a, int b, int c) {
-        return Math.max(a, Math.max(b, c));
+        return MathDemo.max(a, MathDemo.max(b, c));
     }
 
     // varargs

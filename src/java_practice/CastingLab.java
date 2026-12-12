@@ -34,7 +34,7 @@ public class CastingLab {
         System.out.println("===== A: MARKS =====");
         System.out.printf("Wrong average : %d%n", wrong);
         System.out.printf("Right average : %.2f%n", right);
-        System.out.println("Rounded       : " + (int) Math.round(right));
+        System.out.println("Rounded       : " + (int) MathDemo.round(right));
         // Part B: Temperature
         System.out.println("===== B: TEMPERATURE =====");
         System.out.printf("Int result    : %d%n", fahrenheitInt);
