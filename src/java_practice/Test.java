@@ -1,37 +1,26 @@
-public class Test {
-    static String getGrade(int marks) {
-        if (marks < 0 || marks > 100) {
-            return "Invalid";
-        } else if (marks >= 90) {
-            return "A";
-        } else if (marks >= 75) {
-            return "B";
-        } else if (marks >= 60) {
-            return "C";
-        } else if (marks >= 40) {
-            return "D";
-        }
-        return "Fail";
+class Student {
+    private int marks;
+
+    public int getMarks() {
+        return marks;
     }
 
-    static boolean isLeapYear(int year) {
-        return (year % 4 == 0 && year % 100 != 0) || year % 400 == 0;
+    public boolean setMarks(int newMarks) {
+        if (newMarks >= 0 && newMarks <= 100) {
+            marks = newMarks;
+            return true;
+        } else {
+            return false;
+        }
     }
 
-    static double average(int[] marks) {
-        if (marks.length == 0) {
-            return 0;
-        }
-        int sum = 0;
-        for (int mark : marks) {
-            sum += mark;
-        }
-        return (double) sum / marks.length;
-    }
+}
 
+class Main {
     public static void main(String[] args) {
-        System.out.println(getGrade(82));
-        System.out.println(isLeapYear(1900));
-        System.out.println(average(new int[] { 85, 90, 72, 38, 95 }));
+        Student s = new Student();
+        System.out.println("Set 80 : " + (s.setMarks(80) ? "accepted" : "rejected"));
+        System.out.println("Set 150 : " + (s.setMarks(150)));
+        System.out.println("Marks   : " + s.getMarks());
     }
 }
